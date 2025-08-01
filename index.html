@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoApp</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form">
+        <h1>TO DO APP</h1>
+        <div id="TasksBox">
+            <input type="text" name="new-task" id="newTask">
+            <button id="Add">Add Task</button>
+            <button id="finishedTasks-btn">Show Finished Tasks</button>
+            <select name="category" id="category">
+                <option value="all">All</option>
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+            </select>
+        </div>
+        
+        <div class="tasks">  
+            <div id="finishedTasks-box">
+                <h2>Finished Tasks</h2>
+                <div id="finishedTasks">
+                    
+                </div>
+            </div>
+
+            <div>
+                <h2>All Tasks</h2>
+                <div id="allTasksView">
+                    <div id="highPriorityTasks"></div>
+                    <div id="mediumPriorityTasks"></div>
+                    <div id="lowPriorityTasks"></div>
+                    
+                </div>
+            </div>
+
+
+            <button id="clearAll">Clear All</button>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- 
+
+Animated Task Operations
+Task Categories with Color Coding
+Interactive Buttons and Form Handling 
+-->
